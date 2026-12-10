@@ -9,7 +9,7 @@ import streamlit as st
 
 import core
 
-st.set_page_config(page_title="CropForecast PH", page_icon="🌾", layout="wide")
+st.set_page_config(page_title="CropPHorecast PH", page_icon="🌾", layout="wide")
 
 CSV_NAME = "crop_trend_master_2025q4.csv"
 
