@@ -1,4 +1,4 @@
-"""CropForecast PH - Streamlit app: A. Forecast  B. Nowcast  C. Next-quarter risk label."""
+"""CroPHorecast PH - Streamlit app: A. Forecast  B. Nowcast  C. Next-quarter risk label."""
 from __future__ import annotations
 
 import os
@@ -9,7 +9,7 @@ import streamlit as st
 
 import core
 
-st.set_page_config(page_title="CropPHorecast PH", page_icon="🌾", layout="wide")
+st.set_page_config(page_title="CroPHorecast PH", page_icon="🌾", layout="wide")
 
 CSV_NAME = "crop_trend_master_2025q4.csv"
 
@@ -117,12 +117,12 @@ def bundle_with_spinner(task, model_name=None):
 
 
 # ------------------------------------------------------------------ sidebar: data + model
-st.sidebar.title("🌾 CropForecast PH")
+st.sidebar.title("🌾 CroPHorecast PH")
 here = os.path.join(os.path.dirname(os.path.abspath(__file__)), CSV_NAME)
 
 st.title("🌾 Philippine crop production: forecast, nowcast & risk label")
 up = st.file_uploader(f"Upload the dataset: {CSV_NAME}", type="csv",
-                      help="The main CropForecast table (167,699 rows, 34 columns, about 65 MB). "
+                      help="The main CroPHorecast table (167,699 rows, 34 columns, about 65 MB). "
                            "It stays loaded while this browser tab is open.")
 if up is not None:                                   # 1) uploaded file
     content = up.getvalue()
